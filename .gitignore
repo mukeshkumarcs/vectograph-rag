@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+
+# Vector DB
+qdrant_data/
+
+# OCR binaries
+Release-25.12.0-0/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Virtual env
+.venv/
+
+# Local vector DB
+qdrant_data/
+
+# Environment secrets
+.env
+
+# OCR binaries
+Release-25.12.0-0/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+

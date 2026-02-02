@@ -1,0 +1,10 @@
+sentence-transformers
+qdrant-client
+neo4j
+pytesseract
+pdf2image
+python-dotenv
+loguru
+spacy
+requests
+torch
